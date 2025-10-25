@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+<style>
+   body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-image: linear-gradient(140deg,#4c3f8d,#BE91BE);
+        }
+      .container{
+        background-color: #BE91BE;
+        border-radius: 10px;
+        width: 300px;
+        padding: 30px;
+        text-align: center;
+      }
+      input[type="text"] {
+      width: 70%;
+      padding: 8px;
+      margin: 8px 0;
+      border: 2px solid #ada1a4;
+      border-radius: 5px;
+      }
+     button{
+        background-color: rgb(82, 64, 201);
+        border-radius: 5px;
+        padding: 5px 15px;
+    }
+    #tasklist {
+      list-style: none;
+      padding: 0;
+    }
+    #tasklist li{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 15px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    #tasklist li button{
+      background-color: #c36262;
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: none;
+      color: #ffffff;
+    }
+</style>
+
+</head>
+<body>
+  <div class="container">
+    <h1>📝 To-Do List</h1>
+    <div>
+      <input type="text" id="inputtask" placeholder="Enter a new task..." />
+      <button onclick="addtask()">Add</button>
+    </div>
+
+    <ul id="tasklist"></ul>
+  </div>
+
+  <script src="project.js"></script>
+</body>
+</html>

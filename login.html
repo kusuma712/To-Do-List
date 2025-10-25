@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-image: linear-gradient(135deg, #ff1e56, #17bebb);
+        }
+        #container{
+            background-color: whitesmoke;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px;
+            width: 300px;
+            text-align: center;
+        }
+        input[type="text"] {
+        width: 90%;
+        padding: 8px;
+        margin: 8px 0;
+        border: 1px solid #564e51;
+        border-radius: 5px;
+        
+    }
+    button {
+      margin: 5px;
+      padding: 8px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color:#6a82fb;
+      color: white;
+      cursor: pointer;
+    }
+     button:hover {
+      background-color: #fc5c7d;
+    }
+
+    a {
+      display: inline-block;
+      margin: 5px;
+      font-size: 14px;
+      color: #274d76;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        
+        <form action="home.html">
+            <label for="username">Username</label>
+            <input type="text" id="username"><br><br>
+            <label for="password">Password</label>
+            <input type="text" id="password"><br><br>
+            <button>Login</button>
+            <button>Cancel</button>
+            <br>
+            <a href="signup.html">Register</a>
+            <a href="password.html">Forgot password</a>
+        </form>
+      
+    </div>
+</body>
+</html>

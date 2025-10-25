@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-image: linear-gradient(150deg, #ff9a9e, #f7baa9, #fbc2eb);
+        }
+        #container{
+            background-color:rgba(255, 255, 255, 0.5);
+            border-radius: 5px;
+            width: 300px;
+            padding: 30px;
+            text-align: center;
+        }
+        input[type="text"] {
+        width: 90%;
+        padding: 8px;
+        margin: 8px 0;
+        border: 2px solid #ada1a4;
+        border-radius: 5px;
+        
+    }
+    button{
+        background-color: #ff6f61;
+        border-radius: 5px;
+        margin: 5px;
+        padding: 5px 15px;
+    }
+     button:hover {
+      background-color: #ffb347;
+    }
+     a {
+      display: inline-block;
+      margin: 5px;
+      font-size: 14px;
+      color: #274d76;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        
+        <form action="login.html">
+            <label for="firstname">first name</label>
+            <input type="text" id="firstname"><br><br>
+            <label for="lastname">last name</label>
+            <input type="text" id="lastname"><br><br>
+            <label for="create new password">create new Password</label>
+            <input type="text" id="create new password"><br><br>
+            <button>sign up</button>
+            <button>Cancel</button>
+            <br>
+
+        </form>
+    </div>
+</body>
+</html>
